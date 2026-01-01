@@ -18,7 +18,7 @@
   },
   "homepage": "https://github.com/muskanbararia/i_trackCals#readme",
   "dependencies": {
-    "express": "^4.21.2",
+    "express": "^4.22.1",
     "ifct2017": "^2.0.15"
   }
 }
